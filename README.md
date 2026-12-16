@@ -1,11 +1,10 @@
-# Personal Assistant (Stages 1–6)
+# Personal Assistant
 
 ## Environment
 - Windows 10/11
 - Visual Studio 2022 (Desktop development with C++)
 - C++17, x64
 - Console interface: English only
-- No CMake and no external JSON package; the project uses its existing small JSON parser.
 
 ## Open and run
 1. Open `PersonalAssistant.sln` in Visual Studio 2022.
