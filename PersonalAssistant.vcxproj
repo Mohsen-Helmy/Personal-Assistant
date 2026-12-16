@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64"><Configuration>Debug</Configuration><Platform>x64</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64"><Configuration>Release</Configuration><Platform>x64</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{B8A6A4C2-16A1-4D66-A8C4-7C6A7D5A9E10}</ProjectGuid>
+    <RootNamespace>PersonalAssistant</RootNamespace>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>true</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration"><ConfigurationType>Application</ConfigurationType><UseDebugLibraries>false</UseDebugLibraries><PlatformToolset>v143</PlatformToolset><WholeProgramOptimization>true</WholeProgramOptimization><CharacterSet>Unicode</CharacterSet></PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <ImportGroup Label="Shared" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"><Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" /></ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'"><Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" /></ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup><OutDir>$(SolutionDir)$(Configuration)\</OutDir><IntDir>$(SolutionDir)$(Configuration)\obj\</IntDir><TargetName>PersonalAssistant</TargetName></PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile><WarningLevel>Level4</WarningLevel><SDLCheck>true</SDLCheck><PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>true</ConformanceMode><LanguageStandard>stdcpp17</LanguageStandard><AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile>
+    <Link><SubSystem>Console</SubSystem><GenerateDebugInformation>true</GenerateDebugInformation><AdditionalDependencies>bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile><WarningLevel>Level4</WarningLevel><FunctionLevelLinking>true</FunctionLevelLinking><IntrinsicFunctions>true</IntrinsicFunctions><SDLCheck>true</SDLCheck><PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions><ConformanceMode>true</ConformanceMode><LanguageStandard>stdcpp17</LanguageStandard><AdditionalIncludeDirectories>$(ProjectDir)src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories></ClCompile>
+    <Link><SubSystem>Console</SubSystem><EnableCOMDATFolding>true</EnableCOMDATFolding><OptimizeReferences>true</OptimizeReferences><GenerateDebugInformation>true</GenerateDebugInformation><AdditionalDependencies>bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies></Link>
+  </ItemDefinitionGroup>
+<ItemGroup>
+    <ClCompile Include="src\controllers\AuthController.cpp" />
+    <ClCompile Include="src\controllers\GoalController.cpp" />
+    <ClCompile Include="src\controllers\ProfileController.cpp" />
+    <ClCompile Include="src\controllers\ScheduleController.cpp" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\models\Appointment.cpp" />
+    <ClCompile Include="src\models\Event.cpp" />
+    <ClCompile Include="src\models\Goal.cpp" />
+    <ClCompile Include="src\models\ScheduledItems.cpp" />
+    <ClCompile Include="src\models\Task.cpp" />
+    <ClCompile Include="src\models\TaskCategory.cpp" />
+    <ClCompile Include="src\models\User.cpp" />
+    <ClCompile Include="src\security\PasswordHasher.cpp" />
+    <ClCompile Include="src\storage\JsonGoalRepository.cpp" />
+    <ClCompile Include="src\storage\JsonScheduleRepository.cpp" />
+    <ClCompile Include="src\storage\JsonTaskCategoryRepository.cpp" />
+    <ClCompile Include="src\storage\JsonUserRepository.cpp" />
+    <ClCompile Include="src\util\Console.cpp" />
+    <ClCompile Include="src\util\DateTime.cpp" />
+    <ClCompile Include="src\views\AuthView.cpp" />
+    <ClCompile Include="src\views\GoalView.cpp" />
+    <ClCompile Include="src\views\ProfileView.cpp" />
+    <ClCompile Include="src\views\ScheduleView.cpp" />
+    <ClCompile Include="src\controllers\FinanceController.cpp" />
+    <ClCompile Include="src\controllers\ReminderController.cpp" />
+    <ClCompile Include="src\storage\JsonFinanceRepository.cpp" />
+    <ClCompile Include="src\storage\JsonReminderRepository.cpp" />
+    <ClCompile Include="src\views\FinanceView.cpp" />
+    <ClCompile Include="src\views\ReminderView.cpp" />
+  </ItemGroup>
+<ItemGroup>
+    <ClInclude Include="src\controllers\AuthController.h" />
+    <ClInclude Include="src\controllers\GoalController.h" />
+    <ClInclude Include="src\controllers\ProfileController.h" />
+    <ClInclude Include="src\controllers\ScheduleController.h" />
+    <ClInclude Include="src\models\Appointment.h" />
+    <ClInclude Include="src\models\Event.h" />
+    <ClInclude Include="src\models\Goal.h" />
+    <ClInclude Include="src\models\ScheduledItems.h" />
+    <ClInclude Include="src\models\Task.h" />
+    <ClInclude Include="src\models\TaskCategory.h" />
+    <ClInclude Include="src\models\User.h" />
+    <ClInclude Include="src\security\PasswordHasher.h" />
+    <ClInclude Include="src\storage\IGoalRepository.h" />
+    <ClInclude Include="src\storage\IRepository.h" />
+    <ClInclude Include="src\storage\IScheduleRepository.h" />
+    <ClInclude Include="src\storage\ReminderSyncScheduleRepository.h" />
+    <ClInclude Include="src\storage\ITaskCategoryRepository.h" />
+    <ClInclude Include="src\storage\IUserRepository.h" />
+    <ClInclude Include="src\storage\JsonGoalRepository.h" />
+    <ClInclude Include="src\storage\JsonScheduleRepository.h" />
+    <ClInclude Include="src\storage\JsonTaskCategoryRepository.h" />
+    <ClInclude Include="src\storage\JsonUserRepository.h" />
+    <ClInclude Include="src\storage\JsonValue.h" />
+    <ClInclude Include="src\util\Console.h" />
+    <ClInclude Include="src\util\DateTime.h" />
+    <ClInclude Include="src\util\Validation.h" />
+    <ClInclude Include="src\views\AuthView.h" />
+    <ClInclude Include="src\views\GoalView.h" />
+    <ClInclude Include="src\views\ProfileView.h" />
+    <ClInclude Include="src\views\ScheduleView.h" />
+    <ClInclude Include="src\controllers\FinanceController.h" />
+    <ClInclude Include="src\controllers\ReminderController.h" />
+    <ClInclude Include="src\models\Finance.h" />
+    <ClInclude Include="src\models\Reminder.h" />
+    <ClInclude Include="src\storage\IFinanceRepository.h" />
+    <ClInclude Include="src\storage\JsonFinanceRepository.h" />
+    <ClInclude Include="src\storage\IReminderRepository.h" />
+    <ClInclude Include="src\storage\JsonReminderRepository.h" />
+    <ClInclude Include="src\views\FinanceView.h" />
+    <ClInclude Include="src\views\ReminderView.h" />
+  </ItemGroup>
+  <ItemGroup><None Include="data\users.json" /><None Include="data\schedule.json" /><None Include="data\task_categories.json" /><None Include="data\goals.json" /><None Include="data\finance.json" /><None Include="data\reminders.json" /><None Include="README.md" /><None Include="tests\TEST_PLAN.md" /></ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets" />
+  <Target Name="CopyRuntimeData" AfterTargets="Build">
+    <MakeDir Directories="$(OutDir)data" />
+    <Copy SourceFiles="$(ProjectDir)data\users.json" DestinationFiles="$(OutDir)data\users.json" Condition="!Exists('$(OutDir)data\users.json')" />
+    <Copy SourceFiles="$(ProjectDir)data\schedule.json" DestinationFiles="$(OutDir)data\schedule.json" Condition="!Exists('$(OutDir)data\schedule.json')" />
+    <Copy SourceFiles="$(ProjectDir)data\task_categories.json" DestinationFiles="$(OutDir)data\task_categories.json" Condition="!Exists('$(OutDir)data\task_categories.json')" />
+    <Copy SourceFiles="$(ProjectDir)data\goals.json" DestinationFiles="$(OutDir)data\goals.json" Condition="!Exists('$(OutDir)data\goals.json')" />
+    <Copy SourceFiles="$(ProjectDir)data\finance.json" DestinationFiles="$(OutDir)data\finance.json" Condition="!Exists('$(OutDir)data\finance.json')" />
+    <Copy SourceFiles="$(ProjectDir)data\reminders.json" DestinationFiles="$(OutDir)data\reminders.json" Condition="!Exists('$(OutDir)data\reminders.json')" />
+  </Target>
+</Project>
